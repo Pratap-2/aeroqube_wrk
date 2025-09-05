@@ -1,0 +1,274 @@
+{
+  "session_20250823_153650": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-23T15:37:10.558459",
+    "created_at": "2025-08-23T15:37:10.558477"
+  },
+  "session_20250823_153730": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-08-23T15:37:37.360954",
+    "created_at": "2025-08-23T15:37:37.360981"
+  },
+  "session_20250823_153947": {
+    "type": "crm",
+    "uid": "8",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-23T15:41:19.416243",
+    "created_at": "2025-08-23T15:40:34.419935"
+  },
+  "session_20250823_155044": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-23T15:51:01.436972",
+    "created_at": "2025-08-23T15:51:01.436993"
+  },
+  "session_20250823_160605": {
+    "type": "crm",
+    "uid": "8",
+    "company_id": "5",
+    "crm_role": "admin",
+    "last_active": "2025-08-23T16:06:23.530135",
+    "created_at": "2025-08-23T16:06:23.530164"
+  },
+  "session_20250825_192732": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-25T19:32:47.170922",
+    "created_at": "2025-08-25T19:29:08.245050"
+  },
+  "session_20250825_193511": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-25T19:35:27.327093",
+    "created_at": "2025-08-25T19:35:27.327110"
+  },
+  "session_20250825_195114": {
+    "type": "crm",
+    "uid": "9",
+    "company_id": "6",
+    "crm_role": "user",
+    "last_active": "2025-08-25T19:57:29.350256",
+    "created_at": "2025-08-25T19:52:03.103571"
+  },
+  "session_20250825_195842": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-25T19:59:02.442892",
+    "created_at": "2025-08-25T19:59:02.442915"
+  },
+  "session_20250826_120815": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-26T12:09:16.263978",
+    "created_at": "2025-08-26T12:09:16.274999"
+  },
+  "session_20250827_235854": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-27T23:59:12.389037",
+    "created_at": "2025-08-27T23:59:12.389066"
+  },
+  "session_20250828_003444": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T00:35:00.611525",
+    "created_at": "2025-08-28T00:35:00.611537"
+  },
+  "session_20250828_004202": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T00:42:15.437337",
+    "created_at": "2025-08-28T00:42:15.437348"
+  },
+  "session_20250828_005330": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T00:53:41.701477",
+    "created_at": "2025-08-28T00:53:41.701488"
+  },
+  "session_20250828_005629": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T01:01:53.770512",
+    "created_at": "2025-08-28T00:56:33.346416"
+  },
+  "session_20250828_010540": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T01:05:57.931028",
+    "created_at": "2025-08-28T01:05:57.931040"
+  },
+  "session_20250828_011248": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T01:13:01.870861",
+    "created_at": "2025-08-28T01:13:01.870874"
+  },
+  "session_20250828_090549": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T09:08:12.691629",
+    "created_at": "2025-08-28T09:08:12.691660"
+  },
+  "session_20250828_173342": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T17:58:47.029325",
+    "created_at": "2025-08-28T17:33:50.520496"
+  },
+  "session_20250828_182313": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "7",
+    "crm_role": "admin",
+    "last_active": "2025-08-28T18:40:51.680267",
+    "created_at": "2025-08-28T18:23:23.945344"
+  },
+  "session_20250828_190239": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-08-28T19:25:25.168568",
+    "created_at": "2025-08-28T19:16:51.413372"
+  },
+  "session_20250828_194200": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-08-28T19:49:31.151669",
+    "created_at": "2025-08-28T19:42:45.816406"
+  },
+  "session_20250831_185223": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-08-31T18:52:27.509843",
+    "created_at": "2025-08-31T18:52:27.509862"
+  },
+  "session_20250831_191433": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-08-31T19:14:36.961571",
+    "created_at": "2025-08-31T19:14:36.961586"
+  },
+  "session_20250831_191504": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-08-31T19:15:06.956274",
+    "created_at": "2025-08-31T19:15:06.956284"
+  },
+  "session_20250902_082213": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-09-02T08:22:18.956066",
+    "created_at": "2025-09-02T08:22:18.956078"
+  },
+  "session_20250902_084525": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-09-02T08:45:31.895418",
+    "created_at": "2025-09-02T08:45:31.895465"
+  },
+  "session_20250902_093432": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-09-02T09:34:35.106541",
+    "created_at": "2025-09-02T09:34:35.106554"
+  },
+  "session_20250902_095810": {
+    "type": "explore",
+    "uid": null,
+    "company_id": null,
+    "crm_role": null,
+    "last_active": "2025-09-02T09:58:13.522834",
+    "created_at": "2025-09-02T09:58:13.522846"
+  },
+  "session_20250903_210626": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-09-03T21:07:10.463462",
+    "created_at": "2025-09-03T21:07:10.463476"
+  },
+  "session_20250903_210906": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-09-03T21:09:23.640320",
+    "created_at": "2025-09-03T21:09:23.640335"
+  },
+  "session_20250903_211053": {
+    "type": "crm",
+    "uid": "7",
+    "company_id": "5",
+    "crm_role": "user",
+    "last_active": "2025-09-03T21:11:05.036319",
+    "created_at": "2025-09-03T21:11:05.036335"
+  },
+  "session_20250903_215425": {
+    "type": "crm",
+    "uid": "4",
+    "company_id": "5",
+    "crm_role": "admin",
+    "last_active": "2025-09-03T21:59:17.603475",
+    "created_at": "2025-09-03T21:59:17.603500"
+  },
+  "session_20250903_220230": {
+    "type": "crm",
+    "uid": "78",
+    "company_id": "8",
+    "crm_role": "user",
+    "last_active": "2025-09-03T22:22:18.998582",
+    "created_at": "2025-09-03T22:12:25.310513"
+  }
+}
